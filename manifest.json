@@ -1,0 +1,18 @@
+{
+  "name": "C Lanches — Faça seu Pedido",
+  "short_name": "C Lanches",
+  "description": "Cardápio digital e pedidos online",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff5f0",
+  "theme_color": "#ff6b35",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
